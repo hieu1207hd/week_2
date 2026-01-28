@@ -1,0 +1,27 @@
+{
+  "skills": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "Nhận diện và phân loại phương tiện",
+    "Object tracking",
+    "phát hiện vi phạm giao thông",
+    "Phân tích và dự đoán dữ liệu giao thông",
+    "Làm việc nhóm",
+    "Quản lý thời gian",
+    "Tinh thần học hỏi",
+    "Trách nhiệm cao"
+  ],
+  "experience": [],
+  "education": [
+    {
+      "degree": "Sinh viên năm cuối",
+      "major": "Trí tuệ nhân tạo và Giao thông thông minh (ITS/APTS)",
+      "university": "Đại học Công Nghệ Giao Thông Vận Tải (UTT)",
+      "GPA": "2.89/4.0",
+      "classification": "Giỏi",
+      "language": "Tiếng Anh: Khá"
+    }
+  ]
+}

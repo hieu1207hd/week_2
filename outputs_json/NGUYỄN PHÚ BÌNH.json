@@ -1,0 +1,46 @@
+{
+  "skills": [
+    "Python",
+    "SQL",
+    "JavaScript",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "AWS (EC2, IAM, VPC)",
+    "n8n automation",
+    "Phân tích dữ liệu, EDA"
+  ],
+  "experience": [
+    {
+      "title": "Các dự án AI & Data Science",
+      "description": [
+        "Phát hiện tai nạn giao thông (YOLO, Faster R-CNN)",
+        "Phát hiện xi nhan & hướng rẽ",
+        "Dự đoán thời gian chuyến đi taxi (NYC Taxi)",
+        "Triển khai hệ thống AWS Cloud",
+        "Workflow tự động hóa n8n",
+        "Mô phỏng giao thông bằng PTV VISSIM"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "ĐH Công nghệ Giao thông vận tải",
+      "degree": "ĐH",
+      "field": "Trí tuệ nhân tạo & Giao thông thông minh",
+      "duration": "2022–2026"
+    },
+    {
+      "institution": "Google",
+      "degree": "Chứng chỉ",
+      "field": "Google Data Analytics",
+      "duration": "2024"
+    },
+    {
+      "institution": "AWS",
+      "degree": "Chứng chỉ",
+      "field": "AWS Cloud Practitioner",
+      "duration": "2024"
+    }
+  ]
+}

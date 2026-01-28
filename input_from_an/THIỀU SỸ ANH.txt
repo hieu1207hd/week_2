@@ -1,0 +1,33 @@
+Họ và tên: THIỀU SỸ ANH
+SĐT: 038978580
+Email: syanhthieu4@gmail.com
+
+Địa chỉ: Hoàng Mai, Hà Nội
+GitHub: https://github.com/syanh04
+
+GIỚI THIỆU
+Sinh viên năm cuối ngành AI với nền tảng toán học tốt và kinh nghiệm Computer Vision.
+Mục tiêu trở thành AI Engineer chuyên sâu về thị giác máy tính.
+
+HỌC VẤN
+ĐH Công nghệ Giao thông vận tải (UTT)
+Chuyên ngành: Trí tuệ nhân tạo & Giao thông thông minh
+Dự kiến tốt nghiệp: 2026
+GPA: 3.5/4.0
+
+KINH NGHIỆM
+Lập trình viên Computer Vision – Traffic Monitor System (09/2025 – nay)
+Xử lý video thời gian thực bằng Python & OpenCV
+YOLOv8 nhận diện phương tiện (92% mAP)
+Tối ưu đạt 30 FPS
+Nhận diện biển số, ước tính tốc độ, GUI
+
+CHỨNG CHỈ
+TOEIC 600 (2024)
+Tin học văn phòng
+
+KỸ NĂNG
+Python, C++, SQL
+OpenCV, YOLO, PyTorch, Scikit-learn
+Git/GitHub, Google Colab
+Tư duy logic, tự nghiên cứu tài liệu

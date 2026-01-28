@@ -1,0 +1,36 @@
+Họ và tên: NGUYỄN PHÚ BÌNH
+SĐT: 0969951120
+Email: 0969951120b@gmail.com
+
+Địa chỉ: Khương Trung, Thanh Xuân, Hà Nội
+
+HỌC VẤN
+ĐH Công nghệ Giao thông vận tải (2022–2026)
+Chuyên ngành: Trí tuệ nhân tạo & Giao thông thông minh
+
+MỤC TIÊU
+Ứng tuyển Thực tập sinh/Fresher IT, phát triển AI, Data và Cloud.
+
+KINH NGHIỆM
+Các dự án AI & Data Science:
+Phát hiện tai nạn giao thông (YOLO, Faster R-CNN)
+Phát hiện xi nhan & hướng rẽ
+Phát hiện hư hỏng mặt đường
+Dự đoán thời gian chuyến đi taxi (NYC Taxi)
+Triển khai hệ thống AWS Cloud
+Workflow tự động hóa n8n
+Mô phỏng giao thông bằng PTV VISSIM
+
+KỸ NĂNG
+Python, SQL, JavaScript
+Machine Learning, Deep Learning, Computer Vision
+AWS (EC2, IAM, VPC)
+n8n automation
+Phân tích dữ liệu, EDA
+
+CHỨNG CHỈ
+Google Data Analytics (2024)
+AWS Cloud Practitioner (2024)
+
+SỞ THÍCH
+Đọc sách, xem phim, thể thao

@@ -1,0 +1,40 @@
+[NAME]
+Ngày sinh: 25/05/2004
+[ADDRESS]
+SĐT: [PHONE]
+Email: [EMAIL]
+
+TRÌNH ĐỘ HỌC VẤN
+Sinh viên năm cuối ngành Trí tuệ nhân tạo và Giao thông thông minh (ITS/APTS)
+Trường: Đại học Công Nghệ Giao Thông Vận Tải (UTT)
+GPA: 2.89/4.0
+Xếp loại rèn luyện: Giỏi
+Tiếng Anh: Khá
+
+CHỨNG CHỈ
+MOS – Microsoft Office Specialist
+
+KỸ NĂNG
+Artificial Intelligence, Machine Learning, Deep Learning
+Computer Vision cho giao thông
+Nhận diện và phân loại phương tiện
+Object tracking, phát hiện vi phạm giao thông
+Phân tích và dự đoán dữ liệu giao thông
+
+KỸ NĂNG MỀM
+Làm việc nhóm
+Quản lý thời gian
+Tinh thần học hỏi
+Trách nhiệm cao
+
+MỤC TIÊU THỰC TẬP
+Ngắn hạn:
+Vận dụng AI và Computer Vision vào thực tế
+Học hỏi quy trình triển khai mô hình AI
+
+Dài hạn:
+Trở thành Kỹ sư AI trong lĩnh vực giao thông thông minh
+
+DỰ ÁN
+Phát hiện người đội mũ / không đội mũ bảo hiểm (YOLO, OpenCV, Python)
+Dự báo số lượng phương tiện bị delay bằng Machine Learning
