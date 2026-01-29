@@ -17,6 +17,7 @@ email_re = re.compile(r"[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+")
 phone_re = re.compile(r"(\+84[\s\-]?\d{1,2}[\s\-]?\d{3,4}[\s\-]?\d{3,4}|0\d{9,10})")
 
 address_keywords = ["địa chỉ", "address", "quận", "phường", "đường", "street"]
+name_keywords = ["tên", "họ và tên", "fullname", "full name", "name"]
 
 def mask_text(text):
     text = email_re.sub("[EMAIL]", text)
@@ -24,14 +25,21 @@ def mask_text(text):
 
     lines = text.splitlines()
     out = []
+
     for i, line in enumerate(lines):
-        low = line.lower()
-        if any(k in low for k in address_keywords):
-            out.append("[ADDRESS]")
-        elif i == 0 and len(line.split()) <= 6:
+        low = line.lower().strip()
+
+        # Mask NAME: dòng đầu tiên hoặc chứa từ khóa về tên
+        if i == 0 or any(k in low for k in name_keywords):
             out.append("[NAME]")
+
+        # Mask ADDRESS
+        elif any(k in low for k in address_keywords):
+            out.append("[ADDRESS]")
+
         else:
             out.append(line)
+
     return "\n".join(out)
 
 
@@ -40,9 +48,13 @@ def extract_json_llm(masked_text):
 You extract structured info from CV (Vietnamese or English).
 
 skills = Kỹ năng / Skills
-experience = Kinh nghiệm / Work experience
-education = Học vấn / Education
+experience = Kinh nghiệm / Work experience / Dự án
+education = Học vấn / Education 
 
+Return ONLY valid JSON. 
+No explanation. 
+No markdown. 
+No text before or after JSON.
 Return ONLY JSON in this format:
 
 {{
@@ -57,9 +69,7 @@ CV:
 
     completion = client.chat.completions.create(
         model="llama-3.1-8b-instant",
-        messages=[
-            {"role": "user", "content": prompt}
-        ],
+        messages=[{"role": "user", "content": prompt}],
         temperature=0
     )
 

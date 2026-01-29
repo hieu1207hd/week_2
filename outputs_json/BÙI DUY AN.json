@@ -13,15 +13,29 @@
     "Tinh thần học hỏi",
     "Trách nhiệm cao"
   ],
-  "experience": [],
+  "experience": [
+    {
+      "project": "Phát hiện người đội mũ / không đội mũ bảo hiểm",
+      "technologies": [
+        "YOLO",
+        "OpenCV",
+        "Python"
+      ]
+    },
+    {
+      "project": "Dự báo số lượng phương tiện bị delay",
+      "technologies": [
+        "Machine Learning"
+      ]
+    }
+  ],
   "education": [
     {
       "degree": "Sinh viên năm cuối",
-      "major": "Trí tuệ nhân tạo và Giao thông thông minh (ITS/APTS)",
+      "field": "Trí tuệ nhân tạo và Giao thông thông minh",
       "university": "Đại học Công Nghệ Giao Thông Vận Tải (UTT)",
       "GPA": "2.89/4.0",
-      "classification": "Giỏi",
-      "language": "Tiếng Anh: Khá"
+      "rank": "Giỏi"
     }
   ]
 }

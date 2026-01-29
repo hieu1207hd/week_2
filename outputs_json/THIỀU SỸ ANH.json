@@ -9,28 +9,22 @@
     "Scikit-learn",
     "Git/GitHub",
     "Google Colab",
-    "Tư duy logic",
-    "Tự nghiên cứu tài liệu"
+    "Tư duy logic"
   ],
   "experience": [
     {
       "position": "Lập trình viên Computer Vision",
       "company": "Traffic Monitor System",
       "duration": "09/2025 – nay",
-      "responsibilities": [
-        "Xử lý video thời gian thực bằng Python & OpenCV",
-        "YOLOv8 nhận diện phương tiện (92% mAP)",
-        "Tối ưu đạt 30 FPS",
-        "Nhận diện biển số, ước tính tốc độ, GUI"
-      ]
+      "description": "Xử lý video thời gian thực bằng Python & OpenCV, YOLOv8 nhận diện phương tiện (92% mAP), Tối ưu đạt 30 FPS, Nhận diện biển số, ước tính tốc độ, GUI"
     }
   ],
   "education": [
     {
-      "institution": "ĐH Công nghệ Giao thông vận tải (UTT)",
+      "school": "ĐH Công nghệ Giao thông vận tải (UTT)",
       "major": "Trí tuệ nhân tạo & Giao thông thông minh",
-      "expectedGraduation": "2026",
-      "GPA": "3.5/4.0"
+      "graduation_date": "2026",
+      "gpa": "3.5/4.0"
     }
   ]
 }
